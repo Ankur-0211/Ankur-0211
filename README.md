@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am a 3rd-year B.Tech student passionate about AI and problem-solving. <br>I have experience building AI/ML MVPs and am actively improving my core fundamentals through Data Structures and Algorithms.<br>I enjoy experimenting with ideas, building practical projects, and learning from the open-source community. Always open to feedback, guidance, and collaboration.
+I am a 4th-year B.Tech student passionate about AI and problem-solving. <br>I have experience building AI/ML MVPs and am actively improving my core fundamentals through Data Structures and Algorithms.<br>I enjoy experimenting with ideas, building practical projects, and learning from the open-source community. Always open to feedback, guidance, and collaboration.
 
 
 ## 🌐 Socials:
